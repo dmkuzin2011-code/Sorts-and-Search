@@ -5,6 +5,7 @@ def quick_sort(arr):
     left = [x for x in arr if x < pivot]
     middle = [x for x in arr if x == pivot]
     right = [x for x in arr if x > pivot]
-    return quick_sort(left) + middle + quick_sort(right)
+    arr= quick_sort(left) + middle + quick_sort(right)
+    return arr
 #O(nlogn)
 #O(n) but in internet you can search variant O(logn)
