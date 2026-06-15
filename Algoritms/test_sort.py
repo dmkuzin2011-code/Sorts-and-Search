@@ -3,7 +3,8 @@ from bubble_sort import buble_sort
 from quick_sort import quick_sort
 from insertion_sort import insertion_sort
 from merge_sort import merge_sort
-all_algorithms = [buble_sort, quick_sort, insertion_sort, merge_sort]
+from heap_sort import heap_sort
+all_algorithms = [buble_sort, quick_sort, insertion_sort, merge_sort,heap_sort]
 test_data = [
     ([3, 1, 2], [1, 2, 3]),
     ([10, -1, 5, 8], [-1, 5, 8, 10]),
